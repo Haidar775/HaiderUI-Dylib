@@ -17,7 +17,7 @@ jobs:
         run: |
           xcrun -sdk iphoneos clang -arch arm64 -dynamiclib -fobjc-arc \
             -miphoneos-version-min=14.0 \
-            -framework UIKit -framework Foundation -framework QuartzCore \
+            -framework UIKit -framework Foundation -framework QuartzCore -framework CoreGraphics \
             -install_name @rpath/HaiderUI.dylib \
             -o HaiderUI.dylib Welcome.m
 
