@@ -6,16 +6,16 @@
 // ============================================================================
 #define DEV_BADGE_TEXT      @"VIP EDITION • MODIFIED"
 #define WELCOME_TITLE       @"HAIDER AL SULTAN"
-#define WELCOME_SUBTITLE    @"تم تعديل وتطوير هذا التطبيق بأحدث التقنيات لضمان أفضل أداء وتجربة مستخدم سلسة."
+#define WELCOME_SUBTITLE    @"تم تعديل وتطوير هذا التطبيق لضمان أفضل أداء وتجربة مستخدم سلسة."
 
 // الروابط
-#define CHANNEL_URL         @"https://t.me/YourChannel"
-#define SUPPORT_URL         @"https://t.me/YourUsername"
+#define CHANNEL_URL         @"https://t.me/AppleW_7X"
+#define SUPPORT_URL         @"https://t.me/H7aidar"
 
 // النصوص على الأزرار
 #define CHANNEL_BTN_TEXT    @"انضم لقناتنا على تيليجرام"
 #define SUPPORT_BTN_TEXT    @"تواصل مع المطور"
-#define CONTINUE_BTN_TEXT   @"متابعة إلى التطبيق"
+#define CONTINUE_BTN_TEXT   @"الدخول لا تنسونا بالدعاء"
 
 // اللون الأساسي للواجهة (RGB) - حالياً أزرق سماوي نيون احترافي
 #define ACCENT_COLOR        [UIColor colorWithRed:0.04 green:0.52 blue:1.00 alpha:1.0]
